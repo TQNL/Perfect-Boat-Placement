@@ -1,6 +1,12 @@
 {
-    "pack":{
-        "pack_format": 57,
-        "description": "(Chest) Boats in your world will rotate themselves to be perfectly straight or diagonal. By ThijquintNL."
+    "pack": {
+        "description": "\"(Chest) Boats in your world will rotate themselves to be perfectly straight or diagonal. By ThijquintNL.\"",
+        "pack_format": 64,
+        "supported_formats": {
+            "min_inclusive": 64,
+            "max_inclusive": 9999
+        },
+        "min_format": 64,
+        "max_format": 9999
     }
 }
